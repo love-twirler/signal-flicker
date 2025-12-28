@@ -18,7 +18,7 @@ All interactions are read-only.
 
 ## Repository Structure
 
-- **app.signal-flicker.ts**  
+- **app/signal-flicker.ts**  
   Minimal script that connects to Coinbase Wallet and reads data from Base Sepolia.
 
 - **contracts/**  
